@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif, "Poppins", sans-serif;
+}
+/************************* Shared Style ***********************/
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.container {
+    width: 100%;
+    max-width: 1128px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/**************************** Navbar *******************************/
+
+.header {
+    padding: 31px 0;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar_logo img {
+    width: 148px;
+    height: auto;
+}
+.navbar_menu img {
+    width: 48px;
+    height: 48px;
+}
+
+/***************************** Hero Section *************************/
+
+.hero {
+   margin-top: 59px; 
+}
+.hero_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #FEEAE9;
+    border-radius: 12px;
+    padding: 50px;
+}
+.hero_content {
+    max-width: 560px;
+}
+.hero_title {
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    font-family: "Poppins", sans-serif;
+}
+.hero_text {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-bottom: 24px;
+    color: #4E4E4E;
+}
+.hero_price {
+    display: block;
+    font-size: 41px;
+    font-weight: 500;
+    color: #FF136F;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 24px;
+}
+.hero_button {
+    padding: 14px 45px;
+    background: linear-gradient(108deg, #ff589b,#FF136F );
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+}
+.hero_image img {
+    width: 100%;
+    max-width: 400px;
+}
+
+/***************************** Shop Section *************************/
+/****** Categories ******/
+.shop {
+    margin-top: 60px;
+}
+
+.section_title {
+    font-size: 36px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    color: #1F1F1F;
+    margin-bottom: 24px;
+}
+
+.card_wrapper {
+    display: flex;
+    gap: 26px;
+}
+.category_card {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 12px;
+    padding: 20px 30px;
+}
+.category_card_title {
+    font-size: 36px;
+    font-weight: 500;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+}
+.category_card_ img {
+    width: 70px;
+    height: auto;
+}
+.category_card--watch {
+    background: #FF9C35;
+}
+.category_card--bag {
+    background: #FF136F ;
+}
+.category_card--shoe {
+    background: #3F07F8;
+}
+
+/******* Shoes & Backpack *******/
+.section_title {
+    margin-top: 98px;
+    
+}
+.product_section {
+    margin-top: 98px;
+}
+.product_wrapper {
+    display: flex;
+    gap: 24px;
+}
+.product_card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #FFFFFF;
+    border: 1px solid #929292;
+    border-radius: 20px;
+    padding: 24px;
+    text-align: center;
+}
+.product_card_image {
+    width: 100%;
+    max-width: 336px;
+    margin: 0 auto 24px;
+}
+.product_card_title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1F1F1F;
+    margin-bottom: 16px;
+}
+.product_card_text {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #4E4E4E;
+    margin-bottom: 16px;
+}
+.product_card_price {
+    font-size: 24px;
+    font-weight: 500;
+    color: #000000;
+    display: block;
+    margin-bottom: 16px;
+}
+.product_card_btn {
+    padding: 14px 30px;
+    background-color: #000000;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    border-radius: 6px;
+}
+
+/***************** Newsletter ***************/
+
+.newsletter {
+    margin-top: 141px;
+    margin-bottom: 75px;
+}
+.newsletter_wrapper {
+    background: #FEEAE9;
+    padding: 146px 246px;
+    text-align: center;
+    border-radius: 12px;
+    
+}
+.newsletter_title {
+    font-size: 30px;
+    font-weight: 700;
+    color: #1F1F1F;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 4px;
+}
+.newsletter_text {
+    font-size: 16px;
+    font-weight: 400;
+    color: #707070;
+    margin-bottom: 16px;
+}
+.newsletter_form {
+    display: flex;
+    justify-content: center;
+}
+.newsletter_input {
+    width: 683px;
+    padding: 14px;
+    border: none;
+    border-radius: 6px 0 0 6px;
+    outline: none;
+    font-size: 16px;
+}
+.newsletter_btn {
+    background: linear-gradient(108deg, #ff589b,#FF136F ); 
+    color: white;
+    padding: 18px 35px;
+    border-radius: 0 6px 6px 0;
+    font-size: 16px;
+    font-weight: 500;
+}
